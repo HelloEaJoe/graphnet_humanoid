@@ -1,2 +1,0 @@
-代码是在beyondmimic基础上改的，
-你安装好后运行python scripts/rsl_rl/train.py --task=Tracking-Flat-G1-v0 --headless --log_project_name g1 --run_name g1_walk --num_envs=2 --registry_name=hu进行训练
