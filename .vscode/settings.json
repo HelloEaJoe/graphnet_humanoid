@@ -1,0 +1,12 @@
+{
+    // 指向 isaaclab 的上级目录，即包含 isaaclab/ 的那一层
+    "python.analysis.extraPaths": [
+      // "/home/kemove/IsaacLab/source/isaaclab",                        
+    ],
+    "python.autoComplete.extraPaths":[
+      // "/home/kemove/IsaacLab/source/",   
+      // "/home/kemove/IsaacLab/source/isaaclab",                        
+  
+    ],
+    "cursorpyright.analysis.extraPaths": []
+  }
